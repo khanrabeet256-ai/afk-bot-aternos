@@ -898,4 +898,16 @@ console.log(`Auto-Reconnect: ${config.utils['auto-reconnect'] ? 'Enabled' : 'Dis
 console.log('='.repeat(50));
 
 createBot();
+``https://instabox.sh/``
 
+``sudo su``
+
+``cd ``
+
+``apt update ``
+
+``apt upgrade``
+
+``apt install fastfetch``
+
+`fastfetch`
